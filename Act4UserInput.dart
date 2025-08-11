@@ -1,14 +1,14 @@
 import 'dart:io';
 
 void main() {
-  print("Enter your age:");
-  int age = int.parse(stdin.readLineSync()!);
+  print("Enter your name");
+  String? name = stdin.readLineSync();
+  print("Enter your email");
+  String? email = stdin.readLineSync();
+  print("Enter your address");
+  String? address = stdin.readLineSync();
+  print("Enter your course");
+  String? course = stdin.readLineSync();
 
-  if (age >= 18) {
-    print("Adult");
-  } else {
-    print("Minor");
-  }
-
-  print("mj entered her age is $age");
+  print("The entered name is ${name} + ${email} + ${address} + ${course}");
 }

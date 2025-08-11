@@ -9,6 +9,5 @@ void main() {
   } else {
     print("Minor");
   }
-
   print("mj entered her age is $age");
 }
